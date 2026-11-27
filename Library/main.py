@@ -45,7 +45,7 @@ def main():
             if result is True:
                 print("\033[32m Вы успешно взяли книгу.")
             elif result is False:
-                print("\033[31m⚠️ Эта книга уже выдана!")
+                print("\033[31m Эта книга уже выдана!")
             else:
                 print("\033[31m Книга не найдена.")
 
@@ -55,7 +55,7 @@ def main():
             if result is True:
                 print("\033[32m Книга успешно возвращена.")
             elif result is False:
-                print("\033[31m⚠️ Эта книга не числилась выданной.")
+                print("\033[31m Эта книга не числилась выданной.")
             else:
                 print("\033[31m Книга не найдена.")
 
